@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hashini</string>
+    <string name="my_api_key">AIzaSyB5LV67CeSpLCqS0_FvJivSS0hElxV7cVg</string>
+    <string name="text">Hello ! this is a text for testing night mode</string>
+</resources>
